@@ -1,0 +1,9 @@
+name: qd-interference-current
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy>=1.26,<2
+  - scipy>=1.13
+  - matplotlib>=3.9
+  - jupyterlab
